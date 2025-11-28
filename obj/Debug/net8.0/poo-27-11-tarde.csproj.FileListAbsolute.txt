@@ -1,0 +1,14 @@
+C:\Users\159347624\Documents\poo-27-11-tarde\bin\Debug\net8.0\poo-27-11-tarde.exe
+C:\Users\159347624\Documents\poo-27-11-tarde\bin\Debug\net8.0\poo-27-11-tarde.deps.json
+C:\Users\159347624\Documents\poo-27-11-tarde\bin\Debug\net8.0\poo-27-11-tarde.runtimeconfig.json
+C:\Users\159347624\Documents\poo-27-11-tarde\bin\Debug\net8.0\poo-27-11-tarde.dll
+C:\Users\159347624\Documents\poo-27-11-tarde\bin\Debug\net8.0\poo-27-11-tarde.pdb
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\poo-27-11-tarde.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\poo-27-11-tarde.AssemblyInfoInputs.cache
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\poo-27-11-tarde.AssemblyInfo.cs
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\poo-27-11-tarde.csproj.CoreCompileInputs.cache
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\poo-27-11-tarde.dll
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\refint\poo-27-11-tarde.dll
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\poo-27-11-tarde.pdb
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\poo-27-11-tarde.genruntimeconfig.cache
+C:\Users\159347624\Documents\poo-27-11-tarde\obj\Debug\net8.0\ref\poo-27-11-tarde.dll
